@@ -1,9 +1,9 @@
 cask "hako" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "91fe7c24c3fd34dda0f63d19be1b1b99b63d2f16cb58dbf909e1b95816020c13",
-         intel: "2c7b5aae7c6a4bd5194b5f8347ac8e4eab01bd7f74cf1fa34ce67910863e95f3"
+  version "0.1.1"
+  sha256 arm:   "1df2c11751751397866f1314bdb3f33625a966963ae80b7c7fc42db2a3b6c30a",
+         intel: "bac6cc840fdcfdeb91294ba4a5cab78aa1aaa569a7d4e95675d1aac65ccb1f5a"
 
   url "https://github.com/Panharoth06/hako/releases/download/v#{version}/Hako_#{version}_#{arch}.dmg"
   name "Hako"
